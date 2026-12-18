@@ -1,0 +1,17 @@
+{
+  "name": "pmg-user-story-acceptance-criteria",
+  "displayName": "Crafting Testable User Stories and Given-When-Then Acceptance Criteria (Viết User Story chuẩn INVEST và tiêu chí nghiệm thu Given-When-Then)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pmg-user-story-acceptance-criteria",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Crafting Testable User Stories and Given-When-Then Acceptance Criteria | Viết User Story chuẩn INVEST và tiêu chí nghiệm thu Given-When-Then - Chuyển hóa yêu cầu sản phẩm tổng quát",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pmg-user-story-acceptance-criteria (Viết User Story chuẩn INVEST và tiêu chí nghiệm thu Given-When-Then) to my current task",
+    "Validate inputs and checklist for pmg-user-story-acceptance-criteria"
+  ]
+}
